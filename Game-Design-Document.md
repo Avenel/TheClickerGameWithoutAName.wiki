@@ -9,13 +9,14 @@
 ### Arten der Plättchen
 
 - Wiese
+   - Auf diesen können Gebäude gebaut werden
 - Wald
 - Gebirge
    - Gold
    - Kohle
    - Silber
+- Wasser
+   - z.B. für Bau eines Fluss geeignet
 
-
-## Spielfluss
 
 
