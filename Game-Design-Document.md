@@ -8,7 +8,12 @@
 
 ### Arten der Plättchen
 
-- 
+- Wiese
+- Wald
+- Gebirge
+   - Gold
+   - Kohle
+   - Silber
 
 
 ## Spielfluss
