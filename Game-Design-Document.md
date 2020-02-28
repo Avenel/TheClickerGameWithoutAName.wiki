@@ -16,6 +16,7 @@
    - Gold
    - Kohle
    - Silber
+   - Diamanten (bzw. andere Edelsteine)
 - Wasser
    - z.B. für Bau eines Fluss geeignet
 
