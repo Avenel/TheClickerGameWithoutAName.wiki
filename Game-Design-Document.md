@@ -1,5 +1,12 @@
 # Gameplay
 
+## Inspirationen
+
+- Die Siedler 2
+- Carcassonne
+- Anno 1602
+- Zug um Zug
+
 ## "Singleplayer/Aufbau und Oberwelt/Handelswelt"
 
 - Idee ist das die Spieler in der Oberwelt vernetzt sein können, aber in ihrer eigenen, großen Hexagon, alleine sind
