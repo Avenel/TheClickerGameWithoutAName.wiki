@@ -1,8 +1,13 @@
 # Gameplay
 
-## "Ober und Unterwelt"
+## "Singleplayer/Aufbau und Oberwelt/Handelswelt"
 
 - Idee ist das die Spieler in der Oberwelt vernetzt sein können, aber in ihrer eigenen, großen Hexagon, alleine sind
+- In der Handelswelt werden Handelswege gebaut und miteinander benutzt um Waren auszutauschen
+- Handelswege können einem Spieler gehören, aber auch von anderen gegen eine Gebühr benutzt werden
+- Handelswege können, ähnlich wie bei Zug um Zug, mit Karten gebaut werden
+- In der Singleplayerwelt ist der Spieler für sich und zieht seine Wirtschaft auf
+- Ein Spieler soll später mehrere, größere Hexagons besitzen zu können
 
 ## Plättchen
 
