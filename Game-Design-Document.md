@@ -1,11 +1,11 @@
-# Gameplay
-
-## Inspirationen
+# Inspirationen
 
 - Die Siedler 2
 - Carcassonne
 - Anno 1602
 - Zug um Zug
+
+# Gameplay
 
 ## "Singleplayer/Aufbau und Oberwelt/Handelswelt"
 
