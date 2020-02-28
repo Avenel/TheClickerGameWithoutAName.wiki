@@ -1,5 +1,9 @@
 # Gameplay
 
+## "Ober und Unterwelt"
+
+- Idee ist das die Spieler in der Oberwelt vernetzt sein können, aber in ihrer eigenen, großen Hexagon, alleine sind
+
 ## Plättchen
 
 - Die Welt wird von den Spielern mit Hilfe von Plättchen (in Hexagonaler Form) gelegt
