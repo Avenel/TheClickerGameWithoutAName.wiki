@@ -10,6 +10,7 @@
 
 - Wiese
    - Auf diesen können Gebäude gebaut werden
+   - Oder Wege angelegt werden
 - Wald
 - Gebirge
    - Gold
@@ -18,5 +19,9 @@
 - Wasser
    - z.B. für Bau eines Fluss geeignet
 
+## Wege
 
+- Ein Weg dient dazu Rohstoffe zu transportieren
+- Handel zwischen zwei Spielern muss über einen Weg funktionieren
+- Ein Weg wird auf den Kanten eines Plättchen gebaut werden können
 
