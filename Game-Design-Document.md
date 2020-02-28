@@ -35,3 +35,10 @@
 - Handel zwischen zwei Spielern muss über einen Weg funktionieren
 - Ein Weg wird auf den Kanten eines Plättchen gebaut werden können
 
+## Ressourcenabbau
+
+- Damit der Spieler auch etwas davon hat, länger und intensiver Zeit mit dem Spiel zu verbringen, soll er die Ressourcen von Hand einsammeln dürfen. 
+- Ein Ressourcensammler kann erst dann wieder neue Ressourcen sammeln gehen, wenn er Platz "vor seiner Türe" hat. Sammelt der Spieler diese ein, so wird diese direkt in das Lager befördert.
+- Macht der Spieler nichts, so holt ein Arbeiter die Ressource ab und trägt diese in das Lager.
+- Benötigt ein Verarbeitendes Gewerbe Ressourcen, so kann der Spieler diese direkt zu ihm hintransportieren, ansonsten holt sich der Arbeiter das Material aus dem Lager selbst.
+
